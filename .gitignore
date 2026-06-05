@@ -1,0 +1,12 @@
+.venv*/
+inputs/
+outputs/
+__pycache__/
+*.pyc
+*.safetensors
+*.npz
+dist/
+refs/
+.DS_Store
+benchmarks/*.log
+.ruff_cache/
