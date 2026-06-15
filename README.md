@@ -56,7 +56,6 @@ tests/            # captured goldens (.npz) consumed by the Swift port
 inputs/ outputs/  # test images (gitignored)
 ```
 
-> The README previously described a `seedvr2_mlx/` Python package and `docs/` plan + model
-> cards that do not exist in this repo. There is no loader package here; the model cards
-> live under `dist/<repo>/README.md`, and the Swift-port plan lives in the
+> There is no loader package here; the model cards live under `dist/<repo>/README.md`,
+> and the Swift-port plan lives in the
 > [`seedvr2-mlx-swift`](https://github.com/xocialize/seedvr2-mlx-swift) repo (`docs/PORT-PLAN.md`).
